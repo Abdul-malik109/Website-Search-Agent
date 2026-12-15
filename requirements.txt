@@ -1,0 +1,7 @@
+firecrawl-py
+streamlit
+pydantic
+python-dotenv
+langchain>=1.0.0
+langchain-core
+langchain-ollama
